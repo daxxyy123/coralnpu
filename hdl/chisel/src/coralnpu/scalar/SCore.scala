@@ -61,8 +61,8 @@ class SCore(p: Parameters) extends Module {
 
   val lsu = Lsu(p)
   val fault_manager = Module(new FaultManager(p))
-  val retirement_buffer = Module(new RetirementBuffer(p, mini = !p.useRetirementBuffer))
-  val rob_io = retirement_buffer.io
+  val rob = Rob(p)
+  val rob_io = rob.io
 
   rob_io.inst := dispatch.io.inst
   rob_io.jump := dispatch.io.jump

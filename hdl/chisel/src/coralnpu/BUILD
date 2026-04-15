@@ -310,6 +310,7 @@ chisel_library(
         "scalar/Lsu.scala",
         "scalar/Mlu.scala",
         "scalar/Regfile.scala",
+        "scalar/Rob.scala",
         "scalar/SCore.scala",
         "scalar/UncachedFetch.scala",
     ],
